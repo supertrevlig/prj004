@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img">
+<rect width="720" height="520" fill="#ffffff"/>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5"
+        markerWidth="7" markerHeight="7" orient="auto">
+  <path d="M0,0 L10,5 L0,10 z" fill="#111111"/>
+</marker>
+</defs>
+<style>
+  .edge { fill:none; stroke:#111111; stroke-width:2.6; stroke-linecap:round; stroke-linejoin:round; }
+  .arrow { fill:none; stroke:#111111; stroke-width:2.6; stroke-linecap:round; marker-end:url(#arrow); }
+  .node { fill:#ffffff; stroke:#111111; stroke-width:2.6; }
+  .label { font-family:'DejaVu Sans', Arial, Helvetica, sans-serif; font-size:22px; fill:#111111; text-anchor:middle; }
+  .title { font-family:'DejaVu Sans', Arial, Helvetica, sans-serif; font-size:23px; font-weight:600; fill:#111111; text-anchor:middle; }
+  .note { font-family:'DejaVu Sans', Arial, Helvetica, sans-serif; font-size:17px; fill:#333333; text-anchor:middle; }
+  .small { font-family:'DejaVu Sans', Arial, Helvetica, sans-serif; font-size:15px; fill:#333333; text-anchor:middle; }
+  .weight { font-family:'DejaVu Sans', Arial, Helvetica, sans-serif; font-size:19px; font-weight:600; fill:#111111; text-anchor:middle; paint-order:stroke; stroke:#ffffff; stroke-width:10px; }
+  .divider { stroke:#d9d9d9; stroke-width:1.5; }
+  .face1 { fill:#e8f0fe; }
+  .face2 { fill:#e6f4ea; }
+  .face3 { fill:#fef7e0; }
+</style>
+<text class="note" x="30" y="42" style="text-anchor:start">n = 5 &#183; m = 6 &#183; &#931; deg = 12</text>
+<line class="edge" x1="190" y1="400" x2="500" y2="400"/>
+<line class="edge" x1="500" y1="400" x2="500" y2="240"/>
+<line class="edge" x1="500" y1="240" x2="190" y2="240"/>
+<line class="edge" x1="190" y1="240" x2="190" y2="400"/>
+<line class="edge" x1="190" y1="240" x2="345" y2="110"/>
+<line class="edge" x1="500" y1="240" x2="345" y2="110"/>
+<circle class="node" cx="190" cy="400" r="27"/>
+<text class="label" x="190" y="407">A</text>
+<circle class="node" cx="500" cy="400" r="27"/>
+<text class="label" x="500" y="407">B</text>
+<circle class="node" cx="500" cy="240" r="27"/>
+<text class="label" x="500" y="247">C</text>
+<circle class="node" cx="190" cy="240" r="27"/>
+<text class="label" x="190" y="247">D</text>
+<circle class="node" cx="345" cy="110" r="27"/>
+<text class="label" x="345" y="117">E</text>
+<text class="small" x="118" y="455">deg(A) = 2</text>
+<text class="small" x="572" y="455">deg(B) = 2</text>
+<text class="small" x="588" y="245">deg(C) = 3</text>
+<text class="small" x="102" y="245">deg(D) = 3</text>
+<text class="small" x="345" y="62">deg(E) = 2</text>
+</svg>

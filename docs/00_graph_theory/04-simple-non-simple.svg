@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="430" viewBox="0 0 1120 430" role="img">
+<rect width="1120" height="430" fill="#ffffff"/>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5"
+        markerWidth="7" markerHeight="7" orient="auto">
+  <path d="M0,0 L10,5 L0,10 z" fill="#111111"/>
+</marker>
+</defs>
+<style>
+  .edge { fill:none; stroke:#111111; stroke-width:2.6; stroke-linecap:round; stroke-linejoin:round; }
+  .arrow { fill:none; stroke:#111111; stroke-width:2.6; stroke-linecap:round; marker-end:url(#arrow); }
+  .node { fill:#ffffff; stroke:#111111; stroke-width:2.6; }
+  .label { font-family:'DejaVu Sans', Arial, Helvetica, sans-serif; font-size:22px; fill:#111111; text-anchor:middle; }
+  .title { font-family:'DejaVu Sans', Arial, Helvetica, sans-serif; font-size:23px; font-weight:600; fill:#111111; text-anchor:middle; }
+  .note { font-family:'DejaVu Sans', Arial, Helvetica, sans-serif; font-size:17px; fill:#333333; text-anchor:middle; }
+  .small { font-family:'DejaVu Sans', Arial, Helvetica, sans-serif; font-size:15px; fill:#333333; text-anchor:middle; }
+  .weight { font-family:'DejaVu Sans', Arial, Helvetica, sans-serif; font-size:19px; font-weight:600; fill:#111111; text-anchor:middle; paint-order:stroke; stroke:#ffffff; stroke-width:10px; }
+  .divider { stroke:#d9d9d9; stroke-width:1.5; }
+  .face1 { fill:#e8f0fe; }
+  .face2 { fill:#e6f4ea; }
+  .face3 { fill:#fef7e0; }
+</style>
+<text class="title" x="190" y="48">Simple</text>
+<text class="title" x="560" y="48">Multigraph</text>
+<text class="title" x="930" y="48">Pseudograph</text>
+<line class="divider" x1="375" y1="20" x2="375" y2="410"/>
+<line class="divider" x1="745" y1="20" x2="745" y2="410"/>
+<line class="edge" x1="190" y1="330" x2="100" y2="190"/>
+<line class="edge" x1="100" y1="190" x2="280" y2="190"/>
+<line class="edge" x1="280" y1="190" x2="190" y2="330"/>
+<circle class="node" cx="190" cy="330" r="27"/>
+<text class="label" x="190" y="337">A</text>
+<circle class="node" cx="100" cy="190" r="27"/>
+<text class="label" x="100" y="197">B</text>
+<circle class="node" cx="280" cy="190" r="27"/>
+<text class="label" x="280" y="197">C</text>
+<path class="edge" d="M560,330 Q531.823569507531,249.18484817373002 470,190"/>
+<path class="edge" d="M560,330 Q498.1764304924689,270.81515182627 470,190"/>
+<line class="edge" x1="470" y1="190" x2="650" y2="190"/>
+<line class="edge" x1="650" y1="190" x2="560" y2="330"/>
+<circle class="node" cx="560" cy="330" r="27"/>
+<text class="label" x="560" y="337">A</text>
+<circle class="node" cx="470" cy="190" r="27"/>
+<text class="label" x="470" y="197">B</text>
+<circle class="node" cx="650" cy="190" r="27"/>
+<text class="label" x="650" y="197">C</text>
+<path class="edge" d="M 913,310 C 868,248 992,248 947,310"/>
+<path class="edge" d="M930,330 Q901.823569507531,249.18484817373002 840,190"/>
+<path class="edge" d="M930,330 Q868.176430492469,270.81515182627 840,190"/>
+<line class="edge" x1="840" y1="190" x2="1020" y2="190"/>
+<line class="edge" x1="1020" y1="190" x2="930" y2="330"/>
+<circle class="node" cx="930" cy="330" r="27"/>
+<text class="label" x="930" y="337">A</text>
+<circle class="node" cx="840" cy="190" r="27"/>
+<text class="label" x="840" y="197">B</text>
+<circle class="node" cx="1020" cy="190" r="27"/>
+<text class="label" x="1020" y="197">C</text>
+</svg>
